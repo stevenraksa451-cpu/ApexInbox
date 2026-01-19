@@ -36,3 +36,25 @@ button {
 button:hover {
   background: #2563eb;
 }
+.dashboard-container {
+    text-align: center;
+    padding: 50px;
+    background: #020617;
+    border-radius: 12px;
+    width: 400px;
+    margin: auto;
+    margin-top: 50px;
+}
+
+.dashboard-container img {
+    border-radius: 50%;
+    margin: 20px 0;
+}
+
+.dashboard-container button {
+    background: #ef4444;
+}
+
+.dashboard-container button:hover {
+    background: #b91c1c;
+}
